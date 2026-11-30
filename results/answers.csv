@@ -1,0 +1,3 @@
+questions,system,n,abstain,answer_correct,source_chapter_ok,cited_chapter_ok
+sample notes (hand-written),RAG (hybrid + rerank),36,0.0,1.0,1.0,0.8611111111111112
+sample notes (hand-written),LLM closed-book,36,0.0,0.2222222222222222,,

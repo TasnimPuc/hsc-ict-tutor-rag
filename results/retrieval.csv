@@ -1,0 +1,9 @@
+retriever,reranker,questions,chapter@1,chapter_in_top4
+BM25,-,sample notes (hand-written),0.9444444444444444,1.0
+BM25,+ rerank,sample notes (hand-written),1.0,1.0
+multilingual-e5-base,-,sample notes (hand-written),0.9444444444444444,0.9722222222222222
+multilingual-e5-base,+ rerank,sample notes (hand-written),1.0,1.0
+bge-m3,-,sample notes (hand-written),0.9166666666666666,0.9722222222222222
+bge-m3,+ rerank,sample notes (hand-written),1.0,1.0
+BM25 + bge-m3 (RRF),-,sample notes (hand-written),0.9444444444444444,1.0
+BM25 + bge-m3 (RRF),+ rerank,sample notes (hand-written),1.0,1.0
